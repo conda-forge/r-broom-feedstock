@@ -3,7 +3,7 @@
 
 package:
   name: r-broom
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f946601f57b4d90e7d2ea88c55c1516dacb8220cb12a980ba1e0fa1832320f61
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
